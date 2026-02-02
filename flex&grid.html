@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .flex-items{
+            background-color: greenyellow;
+            padding: 20px;
+        }
+        .flex{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 150px;
+            flex-direction: column;
+        }
+        .grid{
+            background-color: aqua;
+            text-align: center;
+        }
+        .main{
+            display: grid;
+            grid-template-columns: 100px 150px 50px;
+            grid-template-rows: 100px 150px;
+            column-gap: 10px;
+            row-gap: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Flex</h1>
+    <div class="flex">
+    <div class="flex-items">1</div>
+    <div class="flex-items">2</div>
+    <div class="flex-items">3</div>
+   </div>
+
+
+   <h2>Grids</h2>
+   <div class="main">
+    <div class="grid">1</div>
+    <div class="grid">2</div>
+    <div class="grid">3</div>
+    <div class="grid">4</div>
+    <div class="grid">5</div>
+    <div class="grid">6</div>
+
+   </div>
+</body>
+</html>

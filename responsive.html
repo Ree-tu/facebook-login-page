@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+            margin: 0;
+            text-align: center;
+            padding: 50px;
+            font-size: 60px;
+            color: violet;
+        }
+        /*desktop devices*/
+        .main{
+            background-color: aquamarine;
+        }
+        /*mobile*/
+        @media(max-width:600px){
+            .main{
+                background-color: rgb(193, 255, 127);
+                font-size: 20px;
+                color: black;
+                padding: 15px;
+            }
+        }
+        /*tablet view*/
+        @media(min-width:601px) and (max-width:1024px){
+            .main{
+                background-color: rgb(255, 127, 206);
+                font-size: 30px;
+                color: brown;
+                padding: 25px;
+            }
+        }
+        
+
+    </style>
+</head>
+<body>
+    <h1 class="main">Responsive Design</h1>
+    <div class="main">
+        Resize the screen <br>
+        check for the color change!
+
+    </div>
+</body>
+</html>

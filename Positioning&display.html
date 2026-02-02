@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+            position: relative;
+            background-color: black;
+            height: 200px;
+            padding: 20px;
+        }
+        .relative{
+            position: relative;
+            left: 50px;
+            top: 20px;
+            background-color: rgb(42, 165, 67);
+            padding: 20px;
+        }
+        .absolute{
+            position: absolute;
+            right: 20px;
+            background-color: aquamarine;
+            padding: 20px;
+        }
+        .fixed{
+            position: fixed;
+            bottom: 15px;
+            right: 15px;
+            background-color: rgb(93, 0, 255);
+            padding: 20px;
+        }
+        .Displaymain span{
+            background-color: maroon;
+            padding: 20px;
+            margin: 5px;
+        }
+        .block{
+            display: block;
+        }
+        .inline{
+            display: inline;
+        }
+        .inline-block{
+            display: inline-block;
+            width: 250px;
+        }
+    </style>
+</head>
+<body>
+    <!--positioning properties-->
+    <div class="main">
+        <!--relative,absolute,fixed-->
+        <!--relative-->
+        <!--stay in normal position,can move left right-->
+        <div class="relative">Relative</div>
+        <!--absolute-->
+        <!--remove it,and place it anywhere where you want to place-->
+        <div class="absolute">Absolute</div>
+        <!--fixed-->
+        <!--does not move,while scrolling the page-->
+        <div class="fixed">Fixed</div>
+    </div>
+    <!--display properties->block,inline,inline-block-->
+    <div class="Displaymain">
+        <!--start from new line-->
+        <span class="block">block</span>
+        <!--stay in the same line-->
+        <span class="inline">inline</span>
+        <!--same as inline-->
+        <span class="inline-block">inline-block</span>
+    </div>
+</body>
+</html>
